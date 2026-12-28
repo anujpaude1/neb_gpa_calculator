@@ -22,6 +22,8 @@
   <a href="web-scientific-calculator/">Free Online Scientific Calculator</a>
   <span class="sep">·</span>
   <a href="https://widemath.com/scientific-calculator/" target="_blank" rel="noopener">Scientific calculator by WideMath</a>
+  <span class="sep">·</span>
+  <a href="https://anujpaudel.com/" target="_blank" rel="noopener">Made by Anuj Paudel</a>
 </footer>
 </main>
 <style>
